@@ -8,8 +8,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 
-# Run as non-root
-RUN useradd --create-home appuser
+# Run as non-root; /app/data holds the SQLite fallback DB (ephemeral is fine —
+# seeds regenerate at startup; use Railway Postgres for real persistence)
+RUN useradd --create-home appuser && mkdir -p /app/data && chown appuser /app/data
 USER appuser
 
 EXPOSE 8000

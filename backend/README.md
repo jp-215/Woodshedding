@@ -67,25 +67,16 @@ Frontend build spec: see `FRONTEND.md`.
 
 | Endpoint | Method | Description |
 |---|---|---|
-| `/health` | GET | `{"status": "ok", "ai": "claude" \| "stub"}` |
+| `/health` | GET | `{"status", "ai": provider, "moss": "cloud" \| "local"}` |
 | `/api/instruments` | GET | Instrument catalog for the UI picker |
-| `/api/coach` | POST | AI coaching text for a detected note |
+| `/api/search` | POST | Moss semantic search over `masters` / `lessons` / `transcripts` |
+| `/api/coach` | POST | **SSE** RAG coach: `retrieval → delta → phrase → suggestion → done` |
+| `/api/greats` (+`/:slug`, `/:slug/related`, `/:slug/media`) | GET | Master profiles (21 seeded), vector-similar artists, media |
+| `/api/videos` (+`/:id`, `/trending`, `/refresh`) | GET/POST | Curated video feed with filters + cursor; Bright Data refresh |
+| `/api/scrape/enqueue`, `/api/scrape/jobs` | POST/GET | Bright Data job control |
+| `/api/public/brightdata/webhook` | POST | HMAC-signed ingestion callback (DB + Moss) |
 
-`POST /api/coach` body:
-
-```json
-{
-  "concert_note": "A",
-  "concert_octave": 4,
-  "instrument": "alto_sax",
-  "frequency": 440.0,
-  "question": "why is this an F sharp for me?"
-}
-```
-
-Note names use sharps (`C, C#, D, D#, E, F, F#, G, G#, A, A#, B`).
-`frequency` and `question` are optional. Response: `{"text": "...", "source": "claude" | "stub"}`.
-The frontend can speak `text` with the browser's SpeechSynthesis API.
+Full request/response shapes, SSE framing, and contract deltas: `FRONTEND.md`.
 
 ## WebSocket protocol — `ws://localhost:8000/ws/pitch`
 

@@ -115,14 +115,85 @@ from the last note event verbatim. Response: `{"text": "...", "source": "..."}`.
 - **Note history (nice-to-have):** scrolling list of recent notes — the raw
   material for transcribing solos.
 
-## 5. Moss (placeholder — TBD)
+## 5. "Spice It Up" contract — implementation status
 
-The Moss integration is not yet specified. Slots where it can attach later
-without rework:
+The backend implements ship-order phases 1–5 of the contract. Honest deltas
+from the original spec are marked ⚠️.
 
-- **Frontend tool:** add it as a component alongside the coach panel.
-- **Backend capability:** it would appear as a new REST endpoint (`/api/...`)
-  following the same JSON patterns; the AI service is already
-  provider-agnostic (`AI_PROVIDER` env), so a new AI backend is a small change.
+### Implemented surface
 
-Keep the layout flexible enough to add one more panel/feature.
+| Contract section | Status |
+|---|---|
+| C. `POST /api/search` | ✅ Moss-powered (`{query, collections?, k?}` → `{results}`) |
+| D. `POST /api/coach` SSE | ✅ `retrieval → delta* → phrase* → suggestion? → done` |
+| A. `/api/greats`, `/:slug`, `/:slug/related`, `/:slug/media` | ✅ 21 seeded masters |
+| B. `/api/videos`, `/:id`, `/refresh`, `/trending` | ✅ seeded; Bright Data fills when key lands |
+| G. `/api/scrape/enqueue`, `/api/scrape/jobs`, webhook | ✅ minimal job tracking + HMAC webhook |
+| WS `phrase_boundary`, `chord_guess`, `tempo_lock`, `silence+duration`, `similarity_ping` | ✅ live |
+| E. `/api/transcribe` extension | ⏳ deferred |
+| F. `/api/me/solos` (+compare) | ⏳ deferred (Moss `transcripts` collection already provisioned) |
+
+### ⚠️ Contract deltas
+
+- **Moss env vars:** the real Moss SDK authenticates with `MOSS_PROJECT_ID` +
+  `MOSS_PROJECT_KEY` (not `MOSS_URL`/`MOSS_API_KEY`). Moss does its own
+  embedding (`moss-minilm`) — no embedding-model column needed.
+- **Bright Data env var:** the key is `BRIGHT_DATA` on Railway
+  (`BRIGHTDATA_API_KEY` accepted as alias); zone env `BRIGHTDATA_ZONE`
+  defaults to `music`.
+- **Cursor semantics:** `next_cursor` is an opaque integer offset; pass it
+  back verbatim; `null` = end of feed.
+- **`silence` event** now carries `duration_ms` (gap since the last note
+  onset when the pipeline flipped to silence).
+- **SSE framing:** every event is one `data: {json}\n\n` frame; no `event:`
+  field, no heartbeats. `suggestion.action` is
+  `{kind: "midi", payload: {intervals, master_slug, solo}}` — semitone
+  intervals, transposition-invariant.
+- **Hero images / video URLs are curated placeholders** (placehold.co images,
+  YouTube search URLs) until Bright Data enrichment replaces them — the
+  shapes match the contract so the UI needs no changes when real data lands.
+- **`/api/coach` replaced** the earlier JSON version (same path, now SSE).
+
+### New WS events (in addition to `note` / `ready` / `error`)
+
+```jsonc
+{"type": "silence", "duration_ms": 480}
+{"type": "phrase_boundary", "at": 1234.567, "notes_count": 7}   // at = server monotonic seconds
+{"type": "tempo_lock", "bpm": 121.5, "confidence": 0.84}         // re-emitted when BPM shifts ≥3
+{"type": "chord_guess", "symbol": "Dm7", "confidence": 0.81}     // emitted on change
+{"type": "similarity_ping", "master_slug": "john-coltrane",
+ "solo": "Acknowledgement (A Love Supreme)", "score": 1.0}       // ≥10 s cooldown between pings
+```
+
+`similarity_ping` is matched on interval contours from the seeded lick
+library (`app/data/licks_seed.json`) — playing the four-note A Love Supreme
+motif (F–A♭–F–B♭ in any key) triggers the Coltrane ping. Great demo moment.
+
+### Coach SSE request body
+
+```ts
+{
+  context: "manuscript" | "greats" | "video" | "chart",
+  note?: { note: string; octave: number },   // last detected note event
+  notes_window?: any[],                       // recent NoteEvents (optional)
+  instrument: string,                         // "alto_sax" etc.
+  bpm?: number, key?: string,
+  reference_slug?: string,                    // e.g. "charlie-parker"
+  user_id?: string,
+  question?: string                           // free-text ask (optional)
+}
+```
+
+Consume with `fetch()` + `ReadableStream` (POST bodies rule out
+`EventSource`): read chunks, split on `\n\n`, `JSON.parse` after `data: `.
+
+### Env vars (Railway)
+
+| Var | Purpose |
+|---|---|
+| `MOSS_PROJECT_ID` / `MOSS_PROJECT_KEY` | Moss cloud (falls back to built-in local search if absent) |
+| `AI_PROVIDER`, `OPENAI_API_KEY` / `ANTHROPIC_API_KEY`, `OPENAI_MODEL` | Coach LLM (stub without keys) |
+| `BRIGHT_DATA`, `BRIGHTDATA_ZONE` | Web unlocker (jobs record `pending_no_key` without it) |
+| `DATABASE_URL` (or `MOTHS_DB_URL`) | Railway Postgres; SQLite fallback |
+| `CORS_ORIGINS` | Comma-list of frontend origins (default `*`) |
+| `SIGNING_SECRET` | HMAC for `/api/public/brightdata/webhook` (`X-Signature` = SHA-256 hex of raw body) |

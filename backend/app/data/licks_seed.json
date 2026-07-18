@@ -1,0 +1,61 @@
+{
+  "_comment": "Iconic phrases encoded as semitone intervals between consecutive notes (transposition-invariant). Contours are approximations of the recorded phrases, curated for live matching; Bright Data enrichment can extend this library. min_score is the per-lick match threshold.",
+  "licks": [
+    {
+      "id": "lick-love-supreme",
+      "master_slug": "john-coltrane",
+      "solo": "Acknowledgement (A Love Supreme)",
+      "label": "The four-note 'A Love Supreme' bass motif",
+      "intervals": [3, -3, 5],
+      "min_score": 1.0
+    },
+    {
+      "id": "lick-blue-monk",
+      "master_slug": "thelonious-monk",
+      "solo": "Blue Monk",
+      "label": "Chromatic walk-up from the Blue Monk theme",
+      "intervals": [1, 1, 1],
+      "min_score": 1.0
+    },
+    {
+      "id": "lick-salt-peanuts",
+      "master_slug": "dizzy-gillespie",
+      "solo": "Salt Peanuts",
+      "label": "The Salt Peanuts octave-leap riff",
+      "intervals": [12, -12, 12],
+      "min_score": 1.0
+    },
+    {
+      "id": "lick-so-what",
+      "master_slug": "miles-davis",
+      "solo": "So What",
+      "label": "So What bass-call contour (Dorian walk-up)",
+      "intervals": [2, 1, 2, 2],
+      "min_score": 1.0
+    },
+    {
+      "id": "lick-nows-the-time",
+      "master_slug": "charlie-parker",
+      "solo": "Now's the Time",
+      "label": "Now's the Time main riff contour",
+      "intervals": [2, -2, -3, 3],
+      "min_score": 0.75
+    },
+    {
+      "id": "lick-take-five",
+      "master_slug": "paul-desmond",
+      "solo": "Take Five",
+      "label": "Take Five opening vamp contour",
+      "intervals": [-2, -1, -2, 5],
+      "min_score": 0.75
+    },
+    {
+      "id": "lick-st-thomas",
+      "master_slug": "sonny-rollins",
+      "solo": "St. Thomas",
+      "label": "St. Thomas calypso theme contour",
+      "intervals": [4, 3, -3, 5],
+      "min_score": 0.75
+    }
+  ]
+}

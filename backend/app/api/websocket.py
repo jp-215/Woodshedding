@@ -26,6 +26,7 @@ from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 from app.config import settings
 from app.models.schemas import ConfigMessage
 from app.services import transposition
+from app.services.analysis import Analyzer
 from app.services.audio_service import AudioService
 from app.services.dsp_service import DSPService
 from app.services.music_theory import analyze_frequency
@@ -41,6 +42,7 @@ class PitchSession:
         self.instrument = instrument
         self.audio = AudioService()
         self.dsp = DSPService(sample_rate)
+        self.analyzer = Analyzer()
         self.last_midi = None
         self.last_emit = 0.0
         self.was_voiced = False
@@ -58,7 +60,9 @@ class PitchSession:
                 if self.was_voiced:
                     self.was_voiced = False
                     self.last_midi = None
-                    yield {"type": "silence"}
+                    # Analyzer emits {"type": "silence", duration_ms} plus a
+                    # phrase_boundary when the pause ends a real phrase.
+                    yield from self.analyzer.on_silence(now)
                 continue
             frequency, confidence = result
             if confidence < settings.min_confidence:
@@ -66,6 +70,9 @@ class PitchSession:
             self.was_voiced = True
             analysis = analyze_frequency(frequency)
             midi = analysis["midi"]
+            # Feed every accepted window to the analyzer — it debounces onsets
+            # internally and may emit tempo_lock / chord_guess / similarity_ping
+            yield from self.analyzer.on_window(midi, now)
             # Debounce: emit when the note changes, or at most every
             # emit_interval_ms for cents/frequency updates on a held note.
             note_changed = midi != self.last_midi

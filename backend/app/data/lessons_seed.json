@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lesson-transposition-eb",
+    "title": "Transposing for Eb instruments",
+    "topic": "transposition",
+    "body": "Eb instruments like alto and baritone saxophone sound a major sixth (alto) or an octave plus a major sixth (bari) below their written pitch. To play a concert-pitch note, read up a major sixth: concert C becomes written A, concert A becomes written F#, concert Bb becomes written G. Shortcut: go up three half steps and then an octave down is the same as down a minor third — so concert key signatures gain three sharps for Eb instruments. Concert Bb major (2 flats) becomes written G major (1 sharp)."
+  },
+  {
+    "id": "lesson-transposition-bb",
+    "title": "Transposing for Bb instruments",
+    "topic": "transposition",
+    "body": "Bb instruments — tenor sax, soprano sax, trumpet, clarinet — sound a major second below written pitch (tenor adds an octave). To match a concert pitch, read up a whole step: concert C is written D, concert Bb is written C. Key signatures gain two sharps: concert Eb major (3 flats) becomes written F major (1 flat). Tenor players reading alto parts: add a fourth."
+  },
+  {
+    "id": "lesson-251-major",
+    "title": "The major ii-V-I progression",
+    "topic": "harmony",
+    "body": "The ii-V-I is jazz's most common progression: in C major it's Dm7 - G7 - Cmaj7. The ii chord (Dm7) creates motion, the V (G7) creates tension with its tritone (B and F), and the I resolves it. Practice arpeggiating each chord, then connect them with guide tones: the 3rd of Dm7 (F) falls to the 7th of G7 (F stays), and the 3rd of G7 (B) resolves to the 7th... actually to the 3rd of C (E) via stepwise motion. Learn it in all 12 keys — most standards are chains of ii-V-Is."
+  },
+  {
+    "id": "lesson-guide-tones",
+    "title": "Guide tones: the skeleton of a solo",
+    "topic": "harmony",
+    "body": "Guide tones are the 3rd and 7th of each chord — the notes that define its quality. A solo built only from guide tones already sounds 'inside' the changes. Exercise: play just the 3rd of every chord in a blues, in time. Then just the 7ths. Then connect 3rds and 7ths with the smoothest possible voice leading. Charlie Parker's lines almost always land on guide tones on strong beats."
+  },
+  {
+    "id": "lesson-bebop-scale",
+    "title": "The bebop dominant scale",
+    "topic": "vocabulary",
+    "body": "The bebop dominant scale adds a passing tone between the b7 and root of the Mixolydian mode: G bebop is G A B C D E F F# G. The added note makes the scale eight tones, so chord tones fall on downbeats when you run it in eighth notes — the secret behind the smooth, endless lines of Parker, Stitt, and Gordon. Practice it descending from each chord tone."
+  },
+  {
+    "id": "lesson-blues-form",
+    "title": "The 12-bar blues form",
+    "topic": "forms",
+    "body": "The jazz 12-bar blues in F: F7 (4 bars, often Bb7 in bar 2), Bb7 (2 bars), F7 (2 bars), Gm7 C7 (bars 9-10), F7 D7 Gm7 C7 turnaround (bars 11-12). Learn to hear the form so deeply you always know where you are without counting. Most jazz repertoire — 'Now's the Time', 'Blue Monk', 'Straight No Chaser', 'Freddie Freeloader' — lives on this form."
+  },
+  {
+    "id": "lesson-enclosures",
+    "title": "Enclosures and approach notes",
+    "topic": "vocabulary",
+    "body": "An enclosure surrounds a target chord tone with neighbors before landing: to target C, play D-B-C (above, below, land) or B-Db-C (chromatic). Bebop lines chain enclosures at phrase ends to create tension-release on every strong beat. Drill: pick a chord tone, approach it with every enclosure pattern, then apply to a ii-V-I."
+  },
+  {
+    "id": "lesson-cents-intonation",
+    "title": "Reading cents: playing in tune",
+    "topic": "intonation",
+    "body": "A cent is 1/100 of a semitone. Within ±5 cents you sound in tune; ±10-20 cents is audibly sharp or flat. Saxophone tendencies: the palm-key notes run sharp, the low register runs flat, and middle D is notoriously stuffy-sharp. Long tones with a tuner (or this app's cents display) train your embouchure to center each note. Remember temperature matters — cold horns play flat; warm up before judging your tuning."
+  },
+  {
+    "id": "lesson-swing-eighths",
+    "title": "Swing eighth notes",
+    "topic": "rhythm",
+    "body": "Swing eighths are not written triplets — the ratio floats between 1:1 (fast bebop, nearly even) and 2:1 (slow-medium shuffle). More important than the ratio is the accent pattern: jazz accents the offbeats ('and' of each beat), the opposite of classical phrasing. Practice scales accenting only the upbeats, and listen to Dexter Gordon for behind-the-beat placement or Sonny Stitt for on-top precision."
+  },
+  {
+    "id": "lesson-pentatonics",
+    "title": "Pentatonic scales in modern jazz",
+    "topic": "vocabulary",
+    "body": "The minor pentatonic (1 b3 4 5 b7) and major pentatonic (1 2 3 5 6) are five-note scales with no half steps — every note sounds strong. Over Dm7, D minor pentatonic is safe; A minor pentatonic (starting on the 5th) adds the 9 and 13 for a modern color. Coltrane and McCoy Tyner built the 'sheets of sound' era on stacked pentatonics. Practice them in fourths, not just steps."
+  },
+  {
+    "id": "lesson-modes-dorian",
+    "title": "Dorian mode and modal jazz",
+    "topic": "harmony",
+    "body": "Dorian is the minor mode with a natural 6th: D Dorian is all white keys D to D. It's the default minor sound in jazz — 'So What' and 'Impressions' are 16 bars of D Dorian, 8 of Eb Dorian, 8 more of D. With no changes to outline, interest must come from melodic development: motifs, sequence, range, dynamics, and space. Start solos simply and build — Miles is the model."
+  },
+  {
+    "id": "lesson-chord-tones-first",
+    "title": "Chord tones first: the arpeggio foundation",
+    "topic": "fundamentals",
+    "body": "Before scales, learn arpeggios: 1-3-5-7 of every chord in the tune, ascending and descending, in time with the recording. Coleman Hawkins built entire masterpieces ('Body and Soul') almost purely from arpeggiated chord tones with chromatic connections. When you can arpeggiate a whole tune from memory, the changes are truly under your fingers."
+  },
+  {
+    "id": "lesson-motivic-development",
+    "title": "Motivic development: say more with less",
+    "topic": "improvisation",
+    "body": "Take a short idea — three to five notes — and develop it: repeat it, transpose it, invert it, stretch its rhythm, fragment it. Sonny Rollins' 'Blue 7' solo famously grows from one tiny cell. Exercise: improvise a full blues chorus using only one motif and its transformations. It feels limiting, then it feels like composing in real time."
+  },
+  {
+    "id": "lesson-call-response",
+    "title": "Call and response phrasing",
+    "topic": "improvisation",
+    "body": "Jazz phrasing descends from the call-and-response of work songs and the Black church: state a phrase (call), answer it (response), leave space between. Cannonball Adderley structures choruses exactly like a preacher building a sermon. Exercise: play two bars, rest two bars, and make each new phrase answer the previous one. The rests are where the audience leans in."
+  },
+  {
+    "id": "lesson-transcribing",
+    "title": "How to transcribe a solo",
+    "topic": "practice",
+    "body": "Transcribing is jazz's core learning loop: 1) choose a solo you love and can sing; 2) learn to sing each phrase before finding it on your horn; 3) match not just pitches but articulation, dynamics, and time feel; 4) transpose favorite phrases to all 12 keys; 5) only then, optionally, write it down. One deeply absorbed chorus beats ten notated ones. This app shows you the written pitch for your horn in real time — use it to check phrases as you hunt them."
+  },
+  {
+    "id": "lesson-long-tones",
+    "title": "Long tones: building your sound",
+    "topic": "practice",
+    "body": "Tone is the first thing listeners hear and the last thing players practice. Daily long-tone routine: 12 half notes per pitch chromatically through your range, straight tone then with vibrato, watching a tuner. Play each note pianissimo-crescendo-decrescendo without pitch drift. Ben Webster and Johnny Hodges built the most beautiful sounds in jazz on exactly this discipline."
+  }
+]

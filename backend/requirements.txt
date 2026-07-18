@@ -7,6 +7,12 @@ openai>=1.50
 pydantic>=2.7
 pydantic-settings>=2.3
 python-dotenv>=1.0
+# Moss vector DB SDK — no macOS x86_64 wheels exist, so skip on Intel Macs
+# (the backend falls back to its local vector driver there). Installs fine on
+# Linux (Docker/Railway) and Apple Silicon.
+moss>=1.7; sys_platform == "linux" or platform_machine == "arm64"
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
 pytest>=8.0
 websockets>=12.0
 httpx>=0.27

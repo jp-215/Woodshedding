@@ -1,0 +1,640 @@
+[
+  {
+    "slug": "charlie-parker",
+    "name": "Charlie Parker",
+    "instrument": "alto sax",
+    "era": "1940s–1955",
+    "tagline": "Bird — the architect of bebop.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Charlie+Parker",
+    "gallery": [],
+    "bio": "Charlie 'Bird' Parker (1920–1955) revolutionized jazz as the co-founder of bebop, transforming it from dance music into high-speed, harmonically dense art music. His alto lines combined blistering technique with a deep blues feeling, and virtually every modern jazz improviser descends from his vocabulary. Standards like 'Ornithology', 'Confirmation', and 'Now's the Time' remain rites of passage for every improviser.",
+    "techniques": [
+      {"title": "Chromatic approach tones", "body": "Parker targeted chord tones by approaching them from a half-step above or below, often chaining two or three approach notes into an enclosure before landing."},
+      {"title": "Upper-structure arpeggios", "body": "He outlined 9ths, 11ths, and 13ths over dominant chords, implying rich harmony over simple changes — the heart of the 'bebop sound'."},
+      {"title": "Rhythmic displacement", "body": "Bird would start phrases on unexpected beats and resolve them across the bar line, keeping even simple blues heads unpredictable."}
+    ],
+    "famous_solos": [
+      {"title": "Ko-Ko", "album": "Savoy sessions", "year": 1945, "youtube_url": "https://www.youtube.com/results?search_query=charlie+parker+ko-ko+1945"},
+      {"title": "Now's the Time", "album": "Savoy sessions", "year": 1945, "youtube_url": "https://www.youtube.com/results?search_query=charlie+parker+nows+the+time"},
+      {"title": "Just Friends", "album": "Charlie Parker with Strings", "year": 1949, "youtube_url": "https://www.youtube.com/results?search_query=charlie+parker+just+friends+strings"}
+    ],
+    "quotes": [
+      {"text": "Music is your own experience, your own thoughts, your wisdom. If you don't live it, it won't come out of your horn.", "source": "attributed, via Nat Hentoff"},
+      {"text": "They teach you there's a boundary line to music. But, man, there's no boundary line to art.", "source": "Down Beat interview"}
+    ],
+    "influences": [{"slug": "lester-young", "name": "Lester Young"}, {"slug": "coleman-hawkins", "name": "Coleman Hawkins"}],
+    "gear": ["King Super 20 alto", "Rico reeds", "Brilhart mouthpiece"],
+    "recommended_listens": [
+      {"title": "The Savoy Recordings", "url": "https://www.youtube.com/results?search_query=charlie+parker+savoy+recordings"},
+      {"title": "Bird and Diz", "url": "https://www.youtube.com/results?search_query=charlie+parker+bird+and+diz+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Charlie_Parker",
+    "sources": [{"title": "Wikipedia — Charlie Parker", "url": "https://en.wikipedia.org/wiki/Charlie_Parker", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "john-coltrane",
+    "name": "John Coltrane",
+    "instrument": "tenor sax",
+    "era": "1955–1967",
+    "tagline": "Trane — sheets of sound and spiritual fire.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=John+Coltrane",
+    "gallery": [],
+    "bio": "John Coltrane (1926–1967) pushed jazz through three revolutions in a single decade: the harmonic obstacle course of 'Giant Steps', the modal explorations with Miles Davis and his own quartet, and the ecstatic free playing of his final years. His practice ethic was legendary — reportedly practicing scales and patterns for hours daily even at the height of his fame.",
+    "techniques": [
+      {"title": "Sheets of sound", "body": "Cascading, near-continuous runs of notes — arpeggios and scale fragments stacked so densely they blur into harmonic washes. Coined by critic Ira Gitler."},
+      {"title": "Coltrane changes", "body": "Root movement in major thirds (B–G–Eb) substituted over conventional progressions, as in 'Giant Steps' and 'Countdown' — still a benchmark for harmonic mastery."},
+      {"title": "Modal pedal-point playing", "body": "Long stretches over one or two chords ('So What', 'Impressions') where interest comes from motivic development, register, and intensity rather than changes."}
+    ],
+    "famous_solos": [
+      {"title": "Giant Steps", "album": "Giant Steps", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=john+coltrane+giant+steps"},
+      {"title": "Acknowledgement", "album": "A Love Supreme", "year": 1964, "youtube_url": "https://www.youtube.com/results?search_query=coltrane+a+love+supreme+acknowledgement"},
+      {"title": "My Favorite Things", "album": "My Favorite Things", "year": 1960, "youtube_url": "https://www.youtube.com/results?search_query=coltrane+my+favorite+things"}
+    ],
+    "quotes": [
+      {"text": "You can play a shoestring if you're sincere.", "source": "interview"},
+      {"text": "I start in the middle of a sentence and move both directions at once.", "source": "interview"}
+    ],
+    "influences": [{"slug": "charlie-parker", "name": "Charlie Parker"}, {"slug": "dexter-gordon", "name": "Dexter Gordon"}, {"slug": "coleman-hawkins", "name": "Coleman Hawkins"}],
+    "gear": ["Selmer Mark VI tenor", "Otto Link metal mouthpiece", "Rico Plasticover reeds"],
+    "recommended_listens": [
+      {"title": "A Love Supreme", "url": "https://www.youtube.com/results?search_query=a+love+supreme+full+album"},
+      {"title": "Blue Train", "url": "https://www.youtube.com/results?search_query=coltrane+blue+train+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/John_Coltrane",
+    "sources": [{"title": "Wikipedia — John Coltrane", "url": "https://en.wikipedia.org/wiki/John_Coltrane", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "miles-davis",
+    "name": "Miles Davis",
+    "instrument": "trumpet",
+    "era": "1945–1991",
+    "tagline": "The sound of cool — reinventor of jazz, five times over.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Miles+Davis",
+    "gallery": [],
+    "bio": "Miles Davis (1926–1991) led or launched nearly every major jazz movement of the second half of the 20th century: bebop sideman to Parker, birth-of-the-cool arranger, modal pioneer with 'Kind of Blue', second-great-quintet innovator, and godfather of fusion with 'Bitches Brew'. His improvising prized space, melody, and tone over velocity — proof that what you leave out matters as much as what you play.",
+    "techniques": [
+      {"title": "Space as a voice", "body": "Miles let phrases breathe, placing silence where others placed runs. His solos often develop one small motif patiently across many bars."},
+      {"title": "Harmon mute intimacy", "body": "The stemless Harmon mute close to the mic became his signature color — fragile, vocal, instantly recognizable."},
+      {"title": "Modal melodicism", "body": "Over static harmony he built solos from scale colors and pacing rather than chord-chasing, defining the modal approach on 'So What' and 'Flamenco Sketches'."}
+    ],
+    "famous_solos": [
+      {"title": "So What", "album": "Kind of Blue", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=miles+davis+so+what"},
+      {"title": "'Round Midnight", "album": "'Round About Midnight", "year": 1957, "youtube_url": "https://www.youtube.com/results?search_query=miles+davis+round+midnight"},
+      {"title": "Freddie Freeloader", "album": "Kind of Blue", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=miles+davis+freddie+freeloader"}
+    ],
+    "quotes": [
+      {"text": "It's not the notes you play, it's the notes you don't play.", "source": "attributed"},
+      {"text": "Don't fear mistakes. There are none.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "dizzy-gillespie", "name": "Dizzy Gillespie"}, {"slug": "charlie-parker", "name": "Charlie Parker"}],
+    "gear": ["Martin Committee trumpet", "Harmon mute"],
+    "recommended_listens": [
+      {"title": "Kind of Blue", "url": "https://www.youtube.com/results?search_query=kind+of+blue+full+album"},
+      {"title": "Workin' with the Miles Davis Quintet", "url": "https://www.youtube.com/results?search_query=workin+miles+davis+quintet"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Miles_Davis",
+    "sources": [{"title": "Wikipedia — Miles Davis", "url": "https://en.wikipedia.org/wiki/Miles_Davis", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "coleman-hawkins",
+    "name": "Coleman Hawkins",
+    "instrument": "tenor sax",
+    "era": "1920s–1969",
+    "tagline": "Hawk — the man who made the tenor saxophone a jazz voice.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Coleman+Hawkins",
+    "gallery": [],
+    "bio": "Coleman Hawkins (1904–1969) essentially invented the jazz tenor saxophone. Before Hawk it was a novelty instrument; after his 1939 recording of 'Body and Soul' — two choruses of pure harmonic improvisation that barely reference the melody — it was the centerpiece of jazz. He remained modern his whole life, hiring young beboppers like Monk and recording with them decades later.",
+    "techniques": [
+      {"title": "Vertical (arpeggio-based) improvising", "body": "Hawkins built solos by running the changes — outlining each chord's arpeggio and connecting them chromatically, a harmonic approach that anticipated bebop."},
+      {"title": "Huge, dark tone with heavy vibrato", "body": "A full-bodied sound with wide, expressive vibrato — the model for Webster, Gordon, and generations of tenor players."},
+      {"title": "Rubato ballad architecture", "body": "On ballads he floated over the pulse, doubling and halving the time to build long dramatic arcs — 'Body and Soul' is the textbook."}
+    ],
+    "famous_solos": [
+      {"title": "Body and Soul", "album": "RCA Victor single", "year": 1939, "youtube_url": "https://www.youtube.com/results?search_query=coleman+hawkins+body+and+soul+1939"},
+      {"title": "The Man I Love", "album": "Signature session", "year": 1943, "youtube_url": "https://www.youtube.com/results?search_query=coleman+hawkins+the+man+i+love+1943"}
+    ],
+    "quotes": [
+      {"text": "If you don't make mistakes, you aren't really trying.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "louis-armstrong", "name": "Louis Armstrong"}],
+    "gear": ["Selmer Balanced Action tenor", "hard-rubber mouthpiece"],
+    "recommended_listens": [
+      {"title": "Body and Soul (1939)", "url": "https://www.youtube.com/results?search_query=coleman+hawkins+body+and+soul"},
+      {"title": "Hawk Eyes", "url": "https://www.youtube.com/results?search_query=coleman+hawkins+hawk+eyes"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Coleman_Hawkins",
+    "sources": [{"title": "Wikipedia — Coleman Hawkins", "url": "https://en.wikipedia.org/wiki/Coleman_Hawkins", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "lester-young",
+    "name": "Lester Young",
+    "instrument": "tenor sax",
+    "era": "1930s–1959",
+    "tagline": "Prez — the cool, floating counterweight to Hawkins.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Lester+Young",
+    "gallery": [],
+    "bio": "Lester 'Prez' Young (1909–1959) offered the great alternative to Coleman Hawkins: where Hawk was vertical and muscular, Prez was horizontal, light, and melodic, floating over the beat with a dry, vibrato-less tone. His relaxed linear phrasing with the Count Basie band became the foundation of cool jazz, and his rhythmic freedom directly shaped Charlie Parker.",
+    "techniques": [
+      {"title": "Linear (melodic) improvising", "body": "Prez favored singable lines that flowed across chord changes rather than spelling each chord — melody first, harmony implied."},
+      {"title": "Laid-back time feel", "body": "He played consistently behind the beat, creating a floating, unhurried swing that generations of cool-school players imitated."},
+      {"title": "Alternate fingerings for color", "body": "Repeating one pitch with different fingerings to change its timbre — a signature honk-and-shade effect on blues riffs."}
+    ],
+    "famous_solos": [
+      {"title": "Lester Leaps In", "album": "Count Basie's Kansas City Seven", "year": 1939, "youtube_url": "https://www.youtube.com/results?search_query=lester+young+lester+leaps+in"},
+      {"title": "Oh, Lady Be Good", "album": "Jones-Smith Incorporated", "year": 1936, "youtube_url": "https://www.youtube.com/results?search_query=lester+young+lady+be+good+1936"}
+    ],
+    "quotes": [
+      {"text": "You've got to be original, man.", "source": "interview"}
+    ],
+    "influences": [{"slug": "louis-armstrong", "name": "Louis Armstrong"}],
+    "gear": ["Conn 10M tenor", "metal Otto Link mouthpiece"],
+    "recommended_listens": [
+      {"title": "The Kansas City Sessions", "url": "https://www.youtube.com/results?search_query=lester+young+kansas+city+sessions"},
+      {"title": "With the Oscar Peterson Trio", "url": "https://www.youtube.com/results?search_query=lester+young+oscar+peterson+trio"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Lester_Young",
+    "sources": [{"title": "Wikipedia — Lester Young", "url": "https://en.wikipedia.org/wiki/Lester_Young", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "sonny-rollins",
+    "name": "Sonny Rollins",
+    "instrument": "tenor sax",
+    "era": "1950s–2012",
+    "tagline": "The Saxophone Colossus — thematic improvisation at its peak.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Sonny+Rollins",
+    "gallery": [],
+    "bio": "Sonny Rollins (b. 1930) is the great thematic improviser: rather than running patterns, he takes a fragment of the melody and develops it obsessively — inverting, displacing, and paraphrasing it across choruses. Famous for his sabbaticals (practicing on the Williamsburg Bridge for two years), he returned each time with a bigger sound and deeper ideas.",
+    "techniques": [
+      {"title": "Thematic development", "body": "Gunther Schuller's famous analysis of 'Blue 7' showed Rollins building an entire solo from one three-note cell — motivic logic instead of licks."},
+      {"title": "Rhythmic wit", "body": "Rollins toys with the beat: double-time bursts, stop-time breaks, and calypso grooves ('St. Thomas') delivered with a comedian's timing."},
+      {"title": "Unaccompanied cadenzas", "body": "Extended solo saxophone passages — whole performances built without a rhythm section, testing pure melodic invention."}
+    ],
+    "famous_solos": [
+      {"title": "St. Thomas", "album": "Saxophone Colossus", "year": 1956, "youtube_url": "https://www.youtube.com/results?search_query=sonny+rollins+st+thomas"},
+      {"title": "Blue 7", "album": "Saxophone Colossus", "year": 1956, "youtube_url": "https://www.youtube.com/results?search_query=sonny+rollins+blue+7"}
+    ],
+    "quotes": [
+      {"text": "Jazz is about being in the moment.", "source": "interview"}
+    ],
+    "influences": [{"slug": "coleman-hawkins", "name": "Coleman Hawkins"}, {"slug": "charlie-parker", "name": "Charlie Parker"}],
+    "gear": ["Selmer Mark VI tenor", "metal Otto Link mouthpiece"],
+    "recommended_listens": [
+      {"title": "Saxophone Colossus", "url": "https://www.youtube.com/results?search_query=saxophone+colossus+full+album"},
+      {"title": "The Bridge", "url": "https://www.youtube.com/results?search_query=sonny+rollins+the+bridge+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Sonny_Rollins",
+    "sources": [{"title": "Wikipedia — Sonny Rollins", "url": "https://en.wikipedia.org/wiki/Sonny_Rollins", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "stan-getz",
+    "name": "Stan Getz",
+    "instrument": "tenor sax",
+    "era": "1940s–1991",
+    "tagline": "The Sound — lyricism that launched bossa nova worldwide.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Stan+Getz",
+    "gallery": [],
+    "bio": "Stan Getz (1927–1991) owned the most beautiful tenor tone of his generation — airy, singing, effortlessly lyrical — earning him the nickname 'The Sound'. A Lester Young disciple and star of Woody Herman's Four Brothers section, he later brought bossa nova to the world with 'The Girl from Ipanema' while remaining a fearsome bebop improviser.",
+    "techniques": [
+      {"title": "Air-rich cool tone", "body": "A fast, light air stream with minimal vibrato produced his floating pastel sound — proof that intensity doesn't require volume."},
+      {"title": "Melodic paraphrase", "body": "Getz stayed close to the song, ornamenting and reshaping the melody rather than abandoning it — ideal study material for ballad playing."},
+      {"title": "Dynamic shading", "body": "He sculpted phrases with constant crescendo and decrescendo, whispering one bar and soaring the next."}
+    ],
+    "famous_solos": [
+      {"title": "The Girl from Ipanema", "album": "Getz/Gilberto", "year": 1964, "youtube_url": "https://www.youtube.com/results?search_query=getz+gilberto+girl+from+ipanema"},
+      {"title": "Early Autumn", "album": "with Woody Herman", "year": 1948, "youtube_url": "https://www.youtube.com/results?search_query=stan+getz+early+autumn"}
+    ],
+    "quotes": [
+      {"text": "Let's face it — we'd all sound like that if we could.", "source": "attributed to John Coltrane, on Getz"}
+    ],
+    "influences": [{"slug": "lester-young", "name": "Lester Young"}],
+    "gear": ["Selmer Mark VI tenor", "hard-rubber Otto Link mouthpiece"],
+    "recommended_listens": [
+      {"title": "Getz/Gilberto", "url": "https://www.youtube.com/results?search_query=getz+gilberto+full+album"},
+      {"title": "Focus", "url": "https://www.youtube.com/results?search_query=stan+getz+focus+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Stan_Getz",
+    "sources": [{"title": "Wikipedia — Stan Getz", "url": "https://en.wikipedia.org/wiki/Stan_Getz", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "paul-desmond",
+    "name": "Paul Desmond",
+    "instrument": "alto sax",
+    "era": "1950s–1977",
+    "tagline": "The dry martini — wit and lyricism in 5/4 time.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Paul+Desmond",
+    "gallery": [],
+    "bio": "Paul Desmond (1924–1977) wrote 'Take Five', the best-selling jazz single ever, and played alto with a feather-light purity that cut against the hard-bop grain of his era. With the Dave Brubeck Quartet he made odd meters sing, and his solos unfold like witty conversation — unhurried, melodic, and quietly sophisticated.",
+    "techniques": [
+      {"title": "Pure, vibrato-less upper register", "body": "Desmond lived in the alto's top range with a clear, flute-like sound — his 'dry martini' tone."},
+      {"title": "Sequential motif building", "body": "He develops ideas in elegant sequences, transposing a shape up or down stepwise so solos feel composed."},
+      {"title": "Odd-meter phrasing", "body": "In 5/4 and 9/8 with Brubeck he phrased across the groupings, making unusual meters feel natural and songful."}
+    ],
+    "famous_solos": [
+      {"title": "Take Five", "album": "Time Out", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=dave+brubeck+take+five"},
+      {"title": "Blue Rondo à la Turk", "album": "Time Out", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=brubeck+blue+rondo+a+la+turk"}
+    ],
+    "quotes": [
+      {"text": "I tried to sound like a dry martini.", "source": "interview, on his tone"}
+    ],
+    "influences": [{"slug": "lester-young", "name": "Lester Young"}, {"slug": "charlie-parker", "name": "Charlie Parker"}],
+    "gear": ["Selmer Super Balanced Action alto", "M.C. Gregory mouthpiece"],
+    "recommended_listens": [
+      {"title": "Time Out", "url": "https://www.youtube.com/results?search_query=time+out+brubeck+full+album"},
+      {"title": "Desmond Blue", "url": "https://www.youtube.com/results?search_query=paul+desmond+desmond+blue"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Paul_Desmond",
+    "sources": [{"title": "Wikipedia — Paul Desmond", "url": "https://en.wikipedia.org/wiki/Paul_Desmond", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "dexter-gordon",
+    "name": "Dexter Gordon",
+    "instrument": "tenor sax",
+    "era": "1940s–1990",
+    "tagline": "Long Tall Dexter — bebop's first great tenor voice.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Dexter+Gordon",
+    "gallery": [],
+    "bio": "Dexter Gordon (1923–1990) translated Charlie Parker's bebop language to the tenor saxophone, delivering it with a huge sound, majestic behind-the-beat time, and playful musical quotes. A key influence on both Coltrane and Rollins, he made a triumphant American comeback in 1976 after years in Copenhagen, and earned an Oscar nomination for 'Round Midnight'.",
+    "techniques": [
+      {"title": "Behind-the-beat delivery", "body": "Dexter lays phrases surprisingly far behind the pulse, generating enormous relaxed swing — try practicing his lines with a metronome to feel how far back he sits."},
+      {"title": "Quoting", "body": "He wove fragments of show tunes and pop songs into solos as sly commentary — a wink to listeners who know the repertoire."},
+      {"title": "Big-room tone", "body": "A wide, resonant sound built on strong air support and open voicings of the throat — every note lands with authority."}
+    ],
+    "famous_solos": [
+      {"title": "Cheese Cake", "album": "Go", "year": 1962, "youtube_url": "https://www.youtube.com/results?search_query=dexter+gordon+cheese+cake"},
+      {"title": "Second Balcony Jump", "album": "Go", "year": 1962, "youtube_url": "https://www.youtube.com/results?search_query=dexter+gordon+second+balcony+jump"}
+    ],
+    "quotes": [
+      {"text": "Jazz to me is a living music. It's a music that since its beginning has expressed the feelings, the dreams, hopes, of the people.", "source": "interview"}
+    ],
+    "influences": [{"slug": "lester-young", "name": "Lester Young"}, {"slug": "charlie-parker", "name": "Charlie Parker"}],
+    "gear": ["Conn 10M, later Selmer Mark VI tenor", "Otto Link mouthpiece"],
+    "recommended_listens": [
+      {"title": "Go", "url": "https://www.youtube.com/results?search_query=dexter+gordon+go+full+album"},
+      {"title": "Our Man in Paris", "url": "https://www.youtube.com/results?search_query=dexter+gordon+our+man+in+paris"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Dexter_Gordon",
+    "sources": [{"title": "Wikipedia — Dexter Gordon", "url": "https://en.wikipedia.org/wiki/Dexter_Gordon", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "ben-webster",
+    "name": "Ben Webster",
+    "instrument": "tenor sax",
+    "era": "1930s–1973",
+    "tagline": "The Brute and the Beautiful — breath, growl, and ballads.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Ben+Webster",
+    "gallery": [],
+    "bio": "Ben Webster (1909–1973), star soloist of Duke Ellington's early-'40s orchestra ('Cotton Tail'), owned two unmistakable voices: a gruff, growling attack on stompers and the breathiest, most tender ballad sound in jazz history. His sub-tone whisper — where breath becomes part of the note — remains the gold standard for ballad tenor.",
+    "techniques": [
+      {"title": "Sub-tone and breath tone", "body": "Playing softly with a relaxed embouchure so air-sound wraps the pitch — Webster's ballads are as much breath as note."},
+      {"title": "Growl and bend", "body": "Throat growl and scooped pitches on up-tempo numbers give his lines a vocal, shouting quality."},
+      {"title": "Vibrato as expression", "body": "Wide, slow vibrato that intensifies at phrase ends — an emotional exclamation mark."}
+    ],
+    "famous_solos": [
+      {"title": "Cotton Tail", "album": "with Duke Ellington", "year": 1940, "youtube_url": "https://www.youtube.com/results?search_query=duke+ellington+cotton+tail+ben+webster"},
+      {"title": "Chelsea Bridge", "album": "with Duke Ellington", "year": 1941, "youtube_url": "https://www.youtube.com/results?search_query=ben+webster+chelsea+bridge"}
+    ],
+    "quotes": [
+      {"text": "If the rhythm section isn't making it, go for yourself.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "coleman-hawkins", "name": "Coleman Hawkins"}, {"slug": "johnny-hodges", "name": "Johnny Hodges"}],
+    "gear": ["Selmer Balanced Action tenor", "hard-rubber Otto Link"],
+    "recommended_listens": [
+      {"title": "Ben Webster Meets Oscar Peterson", "url": "https://www.youtube.com/results?search_query=ben+webster+meets+oscar+peterson"},
+      {"title": "Soulville", "url": "https://www.youtube.com/results?search_query=ben+webster+soulville"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Ben_Webster",
+    "sources": [{"title": "Wikipedia — Ben Webster", "url": "https://en.wikipedia.org/wiki/Ben_Webster", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "johnny-hodges",
+    "name": "Johnny Hodges",
+    "instrument": "alto sax",
+    "era": "1928–1970",
+    "tagline": "Rabbit — the most beautiful glissando in jazz.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Johnny+Hodges",
+    "gallery": [],
+    "bio": "Johnny 'Rabbit' Hodges (1907–1970) was Duke Ellington's star alto voice for four decades and the supreme melodist of the swing era. His seamless portamento — sliding between notes as smoothly as a singer — and honey-rich tone made features like 'Passion Flower' and 'Isfahan' immortal. Even Charlie Parker called him 'the Lily Pons of his instrument'.",
+    "techniques": [
+      {"title": "Portamento (glissando) phrasing", "body": "Hodges connects pitches with controlled slides — finger, embouchure, and air working together. Slow scoops into long tones are the classic exercise."},
+      {"title": "Blues inflection in sweet settings", "body": "Even his most elegant ballads carry blue notes and bent thirds — sweetness with an edge."},
+      {"title": "Economy of notes", "body": "Melody-first solos where every note earns its place; ornamentation, not velocity, carries the expression."}
+    ],
+    "famous_solos": [
+      {"title": "Passion Flower", "album": "with Duke Ellington", "year": 1941, "youtube_url": "https://www.youtube.com/results?search_query=johnny+hodges+passion+flower"},
+      {"title": "Isfahan", "album": "Far East Suite", "year": 1966, "youtube_url": "https://www.youtube.com/results?search_query=johnny+hodges+isfahan"}
+    ],
+    "quotes": [
+      {"text": "Whatever Duke wrote, I just played it my way.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "louis-armstrong", "name": "Louis Armstrong"}],
+    "gear": ["Buescher, later Vito alto", "hard-rubber mouthpiece"],
+    "recommended_listens": [
+      {"title": "Far East Suite (with Ellington)", "url": "https://www.youtube.com/results?search_query=far+east+suite+ellington"},
+      {"title": "Back to Back: Duke Ellington and Johnny Hodges", "url": "https://www.youtube.com/results?search_query=back+to+back+ellington+hodges"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Johnny_Hodges",
+    "sources": [{"title": "Wikipedia — Johnny Hodges", "url": "https://en.wikipedia.org/wiki/Johnny_Hodges", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "cannonball-adderley",
+    "name": "Cannonball Adderley",
+    "instrument": "alto sax",
+    "era": "1955–1975",
+    "tagline": "Joyful, blues-soaked alto — hipness as a fact of life.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Cannonball+Adderley",
+    "gallery": [],
+    "bio": "Julian 'Cannonball' Adderley (1928–1975) burst onto the New York scene as the 'new Bird' and became the sound of soul jazz. A member of the 'Kind of Blue' sextet, his own quintet with brother Nat scored genuine pop hits ('Mercy, Mercy, Mercy'), and his exuberant, gospel-tinged bebop made sophisticated jazz feel like a party.",
+    "techniques": [
+      {"title": "Blues vocabulary at bebop velocity", "body": "Cannonball folds bent blue notes and gospel riffs into fast bop lines — earthy and virtuosic at once."},
+      {"title": "Huge bouncing articulation", "body": "Crisp, joyful tonguing gives his eighth-note lines a dancing, percussive quality."},
+      {"title": "Call-and-response phrasing", "body": "He structures choruses like a preacher — statement, answer, escalation — carrying the audience with him."}
+    ],
+    "famous_solos": [
+      {"title": "Autumn Leaves", "album": "Somethin' Else", "year": 1958, "youtube_url": "https://www.youtube.com/results?search_query=cannonball+adderley+autumn+leaves"},
+      {"title": "Flamenco Sketches", "album": "Kind of Blue", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=kind+of+blue+flamenco+sketches"}
+    ],
+    "quotes": [
+      {"text": "Hipness is not a state of mind, it's a fact of life.", "source": "live stage banter"}
+    ],
+    "influences": [{"slug": "charlie-parker", "name": "Charlie Parker"}, {"slug": "johnny-hodges", "name": "Johnny Hodges"}],
+    "gear": ["King Super 20 alto", "Meyer mouthpiece"],
+    "recommended_listens": [
+      {"title": "Somethin' Else", "url": "https://www.youtube.com/results?search_query=somethin+else+cannonball+full+album"},
+      {"title": "Mercy, Mercy, Mercy! Live at 'The Club'", "url": "https://www.youtube.com/results?search_query=cannonball+adderley+mercy+mercy+mercy"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Cannonball_Adderley",
+    "sources": [{"title": "Wikipedia — Cannonball Adderley", "url": "https://en.wikipedia.org/wiki/Cannonball_Adderley", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "dizzy-gillespie",
+    "name": "Dizzy Gillespie",
+    "instrument": "trumpet",
+    "era": "1940s–1993",
+    "tagline": "Bent horn, puffed cheeks — bebop's teacher and showman.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Dizzy+Gillespie",
+    "gallery": [],
+    "bio": "Dizzy Gillespie (1917–1993) co-invented bebop with Charlie Parker and, unlike Bird, loved to explain it — becoming the music's great teacher and ambassador. His stratospheric trumpet, harmonic sophistication, and fusion of Afro-Cuban rhythms with jazz ('Manteca', 'A Night in Tunisia') opened doors the music still walks through.",
+    "techniques": [
+      {"title": "Upper-register command", "body": "Dizzy's high-note lines weren't stunts — they were fully articulate bebop phrases played an octave above everyone else."},
+      {"title": "Tritone substitutions", "body": "He systematized subbing dominant chords a tritone away, a cornerstone of bebop harmony he taught to a whole generation."},
+      {"title": "Afro-Cuban clave integration", "body": "With Chano Pozo he built jazz on clave rhythms, creating Latin jazz as a lasting genre."}
+    ],
+    "famous_solos": [
+      {"title": "A Night in Tunisia", "album": "various", "year": 1946, "youtube_url": "https://www.youtube.com/results?search_query=dizzy+gillespie+night+in+tunisia"},
+      {"title": "Salt Peanuts", "album": "with Charlie Parker", "year": 1945, "youtube_url": "https://www.youtube.com/results?search_query=dizzy+gillespie+salt+peanuts"}
+    ],
+    "quotes": [
+      {"text": "It's taken me all my life to learn what not to play.", "source": "interview"}
+    ],
+    "influences": [{"slug": "louis-armstrong", "name": "Louis Armstrong"}],
+    "gear": ["Martin Committee with upturned bell"],
+    "recommended_listens": [
+      {"title": "Bird and Diz", "url": "https://www.youtube.com/results?search_query=bird+and+diz+full+album"},
+      {"title": "Afro-Cuban Jazz Moods", "url": "https://www.youtube.com/results?search_query=dizzy+gillespie+manteca"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Dizzy_Gillespie",
+    "sources": [{"title": "Wikipedia — Dizzy Gillespie", "url": "https://en.wikipedia.org/wiki/Dizzy_Gillespie", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "clifford-brown",
+    "name": "Clifford Brown",
+    "instrument": "trumpet",
+    "era": "1952–1956",
+    "tagline": "Brownie — four years that changed the trumpet forever.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Clifford+Brown",
+    "gallery": [],
+    "bio": "Clifford Brown (1930–1956) packed a lifetime of influence into a four-year recording career before dying in a car accident at 25. His warm, singing tone, flawless articulation, and joyful melodic invention — heard with the Brown–Roach quintet on 'Joy Spring' and 'Cherokee' — set the standard every hard-bop trumpeter still chases. Clean-living and beloved, he remains the music's great 'what if'.",
+    "techniques": [
+      {"title": "Articulation clarity", "body": "Every note cleanly tongued even at extreme tempos — practice his lines slowly with a metronome, articulating exactly as he does."},
+      {"title": "Long-form melodic architecture", "body": "Brownie's solos build like compositions: motifs introduced, developed, and resolved over multiple choruses."},
+      {"title": "Warm centered tone at all volumes", "body": "A round, vocal sound from pianissimo to fortissimo — built on fundamentals-first practice."}
+    ],
+    "famous_solos": [
+      {"title": "Joy Spring", "album": "Clifford Brown & Max Roach", "year": 1954, "youtube_url": "https://www.youtube.com/results?search_query=clifford+brown+joy+spring"},
+      {"title": "Cherokee", "album": "Study in Brown", "year": 1955, "youtube_url": "https://www.youtube.com/results?search_query=clifford+brown+cherokee"}
+    ],
+    "quotes": [
+      {"text": "Clifford was a profound influence on my personal life. He showed me that it was possible to live a good, clean life and still be a good jazz musician.", "source": "Sonny Rollins, on Brown"}
+    ],
+    "influences": [{"slug": "dizzy-gillespie", "name": "Dizzy Gillespie"}],
+    "gear": ["Blessing trumpet"],
+    "recommended_listens": [
+      {"title": "Clifford Brown & Max Roach", "url": "https://www.youtube.com/results?search_query=clifford+brown+max+roach+full+album"},
+      {"title": "Study in Brown", "url": "https://www.youtube.com/results?search_query=study+in+brown+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Clifford_Brown",
+    "sources": [{"title": "Wikipedia — Clifford Brown", "url": "https://en.wikipedia.org/wiki/Clifford_Brown", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "thelonious-monk",
+    "name": "Thelonious Monk",
+    "instrument": "piano",
+    "era": "1940s–1976",
+    "tagline": "The High Priest of Bebop — angular, essential, inimitable.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Thelonious+Monk",
+    "gallery": [],
+    "bio": "Thelonious Monk (1917–1982) built one of the most complete musical worlds in jazz: a compositional book ('Round Midnight', 'Blue Monk', 'Straight, No Chaser') second only to Ellington's, played with percussive attack, whole-tone runs, dissonant clusters, and silences that swing harder than most players' notes. Dismissed early as eccentric, he is now understood as one of the music's great architects.",
+    "techniques": [
+      {"title": "Whole-tone runs and clusters", "body": "Monk's signature descending whole-tone flourishes and crushed seconds turn 'wrong' notes into structural colors."},
+      {"title": "Space and rhythmic suspense", "body": "He leaves shocking gaps, then lands a note just off where you expect — comping like a drummer with pitches."},
+      {"title": "Composition-first improvising", "body": "Monk solos develop the tune itself, not generic licks — study any solo and you'll find the melody hiding everywhere."}
+    ],
+    "famous_solos": [
+      {"title": "Blue Monk", "album": "Thelonious Monk Trio", "year": 1954, "youtube_url": "https://www.youtube.com/results?search_query=thelonious+monk+blue+monk"},
+      {"title": "'Round Midnight", "album": "Genius of Modern Music", "year": 1947, "youtube_url": "https://www.youtube.com/results?search_query=monk+round+midnight"}
+    ],
+    "quotes": [
+      {"text": "The piano ain't got no wrong notes.", "source": "attributed"},
+      {"text": "A genius is the one most like himself.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "duke-ellington", "name": "Duke Ellington"}],
+    "gear": ["Steinway grand", "flat-fingered attack"],
+    "recommended_listens": [
+      {"title": "Brilliant Corners", "url": "https://www.youtube.com/results?search_query=brilliant+corners+monk+full+album"},
+      {"title": "Monk's Dream", "url": "https://www.youtube.com/results?search_query=monks+dream+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Thelonious_Monk",
+    "sources": [{"title": "Wikipedia — Thelonious Monk", "url": "https://en.wikipedia.org/wiki/Thelonious_Monk", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "bill-evans",
+    "name": "Bill Evans",
+    "instrument": "piano",
+    "era": "1956–1980",
+    "tagline": "Impressionist harmony and the conversational trio.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Bill+Evans",
+    "gallery": [],
+    "bio": "Bill Evans (1929–1980) changed how jazz piano sounds: rootless voicings, impressionist colors from Debussy and Ravel, and a singing touch. On 'Kind of Blue' his conception shaped modal jazz itself; with his trio (especially the 1961 Village Vanguard group with Scott LaFaro) he redefined the rhythm section as a three-way conversation rather than soloist-plus-accompaniment.",
+    "techniques": [
+      {"title": "Rootless left-hand voicings", "body": "Three- and four-note voicings omitting the root (guide tones plus color tones) — the modern standard for comping, codified by Evans."},
+      {"title": "Melodic interior lines", "body": "Inner voices move stepwise inside sustained chords, creating counterpoint within the harmony."},
+      {"title": "Rhythmic displacement of phrases", "body": "Evans floats phrases across bar lines, delaying resolutions so the time breathes."}
+    ],
+    "famous_solos": [
+      {"title": "Waltz for Debby", "album": "Waltz for Debby", "year": 1961, "youtube_url": "https://www.youtube.com/results?search_query=bill+evans+waltz+for+debby"},
+      {"title": "Blue in Green", "album": "Kind of Blue", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=bill+evans+blue+in+green"}
+    ],
+    "quotes": [
+      {"text": "Jazz is not a what, it is a how.", "source": "interview"}
+    ],
+    "influences": [{"slug": "thelonious-monk", "name": "Thelonious Monk"}],
+    "gear": ["Steinway grand"],
+    "recommended_listens": [
+      {"title": "Sunday at the Village Vanguard", "url": "https://www.youtube.com/results?search_query=sunday+at+the+village+vanguard"},
+      {"title": "Portrait in Jazz", "url": "https://www.youtube.com/results?search_query=portrait+in+jazz+bill+evans"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Bill_Evans",
+    "sources": [{"title": "Wikipedia — Bill Evans", "url": "https://en.wikipedia.org/wiki/Bill_Evans", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "louis-armstrong",
+    "name": "Louis Armstrong",
+    "instrument": "trumpet",
+    "era": "1920s–1971",
+    "tagline": "Pops — where jazz solo improvisation begins.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Louis+Armstrong",
+    "gallery": [],
+    "bio": "Louis Armstrong (1901–1971) invented the jazz solo as we know it. His Hot Five and Hot Seven recordings (1925–28) — 'West End Blues', 'Potato Head Blues' — shifted jazz from collective improvisation to the individual virtuoso voice, established swing feeling itself, and his vocal phrasing shaped popular singing forever. Everything in this app descends from him.",
+    "techniques": [
+      {"title": "Swing phrasing", "body": "Armstrong's placement of notes against the beat — anticipating, delaying, accenting — literally defined what 'swinging' means."},
+      {"title": "Operatic solo architecture", "body": "His solos build to dramatic high-note climaxes with a storyteller's pacing; the 'West End Blues' cadenza is the founding document."},
+      {"title": "Vocalized instrumental sound", "body": "He played like he sang and sang like he played — rips, glisses, and terminal vibrato that made the horn a voice."}
+    ],
+    "famous_solos": [
+      {"title": "West End Blues", "album": "Hot Five", "year": 1928, "youtube_url": "https://www.youtube.com/results?search_query=louis+armstrong+west+end+blues"},
+      {"title": "Potato Head Blues", "album": "Hot Seven", "year": 1927, "youtube_url": "https://www.youtube.com/results?search_query=louis+armstrong+potato+head+blues"}
+    ],
+    "quotes": [
+      {"text": "If you have to ask what jazz is, you'll never know.", "source": "attributed"},
+      {"text": "What we play is life.", "source": "interview"}
+    ],
+    "influences": [],
+    "gear": ["Selmer trumpet", "handkerchief"],
+    "recommended_listens": [
+      {"title": "The Complete Hot Five and Hot Seven Recordings", "url": "https://www.youtube.com/results?search_query=hot+five+hot+seven+armstrong"},
+      {"title": "Ella and Louis", "url": "https://www.youtube.com/results?search_query=ella+and+louis+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "sources": [{"title": "Wikipedia — Louis Armstrong", "url": "https://en.wikipedia.org/wiki/Louis_Armstrong", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "duke-ellington",
+    "name": "Duke Ellington",
+    "instrument": "piano",
+    "era": "1920s–1974",
+    "tagline": "Beyond category — America's greatest composer at the piano.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Duke+Ellington",
+    "gallery": [],
+    "bio": "Duke Ellington (1899–1974) wrote thousands of works and led his orchestra for half a century, composing not for instruments but for the specific human voices in his band — Hodges' glissandi, Webster's breath, Cootie Williams' growl. From 'Mood Indigo' to the sacred concerts, his harmonic daring and orchestral color made 'jazz composer' a title worthy of the concert hall.",
+    "techniques": [
+      {"title": "Voicing across sections", "body": "Ellington mixed instruments from different sections (clarinet lead over muted brass in 'Mood Indigo') to invent colors no one else had."},
+      {"title": "Writing for individuals", "body": "Parts tailored to each player's sound and quirks — a lesson for arrangers: orchestrate people, not instruments."},
+      {"title": "Percussive piano comping", "body": "His sparse, stabbing piano set up the band like a drummer — listen to how much he says with three notes."}
+    ],
+    "famous_solos": [
+      {"title": "Take the 'A' Train (band feature)", "album": "RCA sessions", "year": 1941, "youtube_url": "https://www.youtube.com/results?search_query=duke+ellington+take+the+a+train"},
+      {"title": "Diminuendo and Crescendo in Blue", "album": "Ellington at Newport", "year": 1956, "youtube_url": "https://www.youtube.com/results?search_query=ellington+newport+1956+diminuendo"}
+    ],
+    "quotes": [
+      {"text": "There are two kinds of music. Good music, and the other kind.", "source": "interview"}
+    ],
+    "influences": [],
+    "gear": ["Steinway grand"],
+    "recommended_listens": [
+      {"title": "Ellington at Newport 1956", "url": "https://www.youtube.com/results?search_query=ellington+at+newport+1956"},
+      {"title": "Far East Suite", "url": "https://www.youtube.com/results?search_query=far+east+suite+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Duke_Ellington",
+    "sources": [{"title": "Wikipedia — Duke Ellington", "url": "https://en.wikipedia.org/wiki/Duke_Ellington", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "charles-mingus",
+    "name": "Charles Mingus",
+    "instrument": "bass",
+    "era": "1950s–1979",
+    "tagline": "The Angry Man of Jazz — gospel fire and compositional genius.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Charles+Mingus",
+    "gallery": [],
+    "bio": "Charles Mingus (1922–1979) made the bass a lead voice and the band a living organism. His workshops blurred composition and improvisation — riffs shouted mid-performance, tempos that surge and collapse, gospel and Ellington and free jazz colliding in works like 'Goodbye Pork Pie Hat' (his elegy for Lester Young) and the album 'Mingus Ah Um'. Volcanic, tender, and utterly original.",
+    "techniques": [
+      {"title": "Conversational bass lines", "body": "Mingus' walking lines answer the soloist — countermelodies, pedal points, and sudden double-time rather than plain roots."},
+      {"title": "Collective shout choruses", "body": "Layered riffs building to ecstatic group climaxes, drawn from the Holiness church services of his childhood."},
+      {"title": "Elastic tempo", "body": "His bands accelerate and decelerate as an expressive device — feel-based conducting from the bass."}
+    ],
+    "famous_solos": [
+      {"title": "Goodbye Pork Pie Hat", "album": "Mingus Ah Um", "year": 1959, "youtube_url": "https://www.youtube.com/results?search_query=goodbye+pork+pie+hat+mingus"},
+      {"title": "Haitian Fight Song", "album": "The Clown", "year": 1957, "youtube_url": "https://www.youtube.com/results?search_query=mingus+haitian+fight+song"}
+    ],
+    "quotes": [
+      {"text": "Making the simple complicated is commonplace; making the complicated simple, awesomely simple, that's creativity.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "duke-ellington", "name": "Duke Ellington"}],
+    "gear": ["German flat-back upright bass"],
+    "recommended_listens": [
+      {"title": "Mingus Ah Um", "url": "https://www.youtube.com/results?search_query=mingus+ah+um+full+album"},
+      {"title": "The Black Saint and the Sinner Lady", "url": "https://www.youtube.com/results?search_query=black+saint+sinner+lady"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Charles_Mingus",
+    "sources": [{"title": "Wikipedia — Charles Mingus", "url": "https://en.wikipedia.org/wiki/Charles_Mingus", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "wayne-shorter",
+    "name": "Wayne Shorter",
+    "instrument": "tenor sax",
+    "era": "1959–2023",
+    "tagline": "The zero-gravity composer — jazz means: I dare you.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Wayne+Shorter",
+    "gallery": [],
+    "bio": "Wayne Shorter (1933–2023) wrote the most-covered jazz compositions of the post-bop era ('Footprints', 'Speak No Evil', 'Infant Eyes') while defining two epochs as a player: the dark, elliptical tenor of Miles Davis' second great quintet, and the soaring soprano of Weather Report. His solos are riddles — fragments, silences, and sudden leaps that imply more than they state.",
+    "techniques": [
+      {"title": "Compositional ambiguity", "body": "Shorter's tunes float between keys with slash chords and non-functional harmony — analyze 'Nefertiti' to see melody as the engine instead of changes."},
+      {"title": "Fragmented motivic soloing", "body": "Short, question-like phrases separated by space; development happens across the whole solo, not within each lick."},
+      {"title": "Cross-register leaps", "body": "Wide intervallic jumps delivered with a singer's legato — practice octave-plus leaps slurred and in time."}
+    ],
+    "famous_solos": [
+      {"title": "Footprints", "album": "Adam's Apple", "year": 1966, "youtube_url": "https://www.youtube.com/results?search_query=wayne+shorter+footprints"},
+      {"title": "Infant Eyes", "album": "Speak No Evil", "year": 1965, "youtube_url": "https://www.youtube.com/results?search_query=wayne+shorter+infant+eyes"}
+    ],
+    "quotes": [
+      {"text": "Jazz means: I dare you.", "source": "interview"}
+    ],
+    "influences": [{"slug": "john-coltrane", "name": "John Coltrane"}, {"slug": "lester-young", "name": "Lester Young"}],
+    "gear": ["Selmer Mark VI tenor and soprano"],
+    "recommended_listens": [
+      {"title": "Speak No Evil", "url": "https://www.youtube.com/results?search_query=speak+no+evil+full+album"},
+      {"title": "Juju", "url": "https://www.youtube.com/results?search_query=wayne+shorter+juju+full+album"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Wayne_Shorter",
+    "sources": [{"title": "Wikipedia — Wayne Shorter", "url": "https://en.wikipedia.org/wiki/Wayne_Shorter", "scraped_at": "seed"}]
+  },
+  {
+    "slug": "sonny-stitt",
+    "name": "Sonny Stitt",
+    "instrument": "alto sax",
+    "era": "1940s–1982",
+    "tagline": "The Lone Wolf — bebop's tireless perfectionist.",
+    "hero_image": "https://placehold.co/1200x630/16161d/f5c518?text=Sonny+Stitt",
+    "gallery": [],
+    "bio": "Sonny Stitt (1924–1982) recorded over 100 albums, crisscrossing the country sitting in with local rhythm sections — the 'Lone Wolf' of bebop. Accused early of copying Parker, he answered by switching often to tenor and out-drilling everyone: his changes-running was so precise that 'Stitt-clean' remains shorthand for flawless bebop execution.",
+    "techniques": [
+      {"title": "Pattern mastery", "body": "Stitt drilled ii-V-I vocabulary in all twelve keys until automatic — the classic model for building bebop fluency through systematic practice."},
+      {"title": "Double-time precision", "body": "His double-time runs stay perfectly even and articulated; practice with metronome on 2 and 4 to build the same engine."},
+      {"title": "Alto/tenor bilingualism", "body": "He kept distinct voices on both horns — proof that concept, not the instrument, defines your sound."}
+    ],
+    "famous_solos": [
+      {"title": "The Eternal Triangle", "album": "Sonny Side Up", "year": 1957, "youtube_url": "https://www.youtube.com/results?search_query=eternal+triangle+sonny+side+up"},
+      {"title": "Constellation", "album": "Constellation", "year": 1972, "youtube_url": "https://www.youtube.com/results?search_query=sonny+stitt+constellation"}
+    ],
+    "quotes": [
+      {"text": "You've got to pay your dues before you can sing the blues.", "source": "attributed"}
+    ],
+    "influences": [{"slug": "charlie-parker", "name": "Charlie Parker"}, {"slug": "lester-young", "name": "Lester Young"}],
+    "gear": ["Selmer Mark VI alto and tenor"],
+    "recommended_listens": [
+      {"title": "Sonny Side Up (with Gillespie & Rollins)", "url": "https://www.youtube.com/results?search_query=sonny+side+up+full+album"},
+      {"title": "Stitt Plays Bird", "url": "https://www.youtube.com/results?search_query=stitt+plays+bird"}
+    ],
+    "wiki_url": "https://en.wikipedia.org/wiki/Sonny_Stitt",
+    "sources": [{"title": "Wikipedia — Sonny Stitt", "url": "https://en.wikipedia.org/wiki/Sonny_Stitt", "scraped_at": "seed"}]
+  }
+]
