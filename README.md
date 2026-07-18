@@ -31,7 +31,8 @@ Woodshedding does it autonomously, in close to real time:
 | Path | What it is |
 |---|---|
 | [`backend/`](backend/) | FastAPI backend — WebSocket pitch pipeline, YIN (from-scratch numpy), transposition engine, AI coach. See [`backend/README.md`](backend/README.md) for setup, API docs, and the WebSocket protocol. |
-| [`backend/FRONTEND.md`](backend/FRONTEND.md) | Complete requirements spec for the React + TypeScript frontend (built in Lovable with the Web Audio API). |
+| [`FRONTEND_AGENT.md`](FRONTEND_AGENT.md) | **Hand this to the Lovable agent** — complete frontend build brief: every endpoint, WS/SSE event, code snippets, and UI requirements. |
+| [`backend/FRONTEND.md`](backend/FRONTEND.md) | Backend-side contract reference (protocol details + implementation deltas). |
 
 ## Tech highlights
 
